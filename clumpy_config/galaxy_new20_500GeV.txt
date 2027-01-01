@@ -1,0 +1,25 @@
+# The SAME 20 galaxies as galaxy_new20_100GeV.txt, with m_DM = 500 GeV.
+# The DM mass does not change the clumps, only the flux maps. These runs add NO
+# clump statistics: never count them together with the 100 GeV ones.
+# Run with slurm/clumpy_g7_new20.sbatch
+# ID        SEED  MDM  NCLUMPS  MMIN   MMAXFR  PSI  THETA  NSIDE  GALLIST  LABEL
+g8ens032    7660  500  200      1e-07  0.01    0    90     2048   none     new_seed7660_500GeV
+g8ens033    6102  500  200      1e-07  0.01    0    90     2048   none     new_seed6102_500GeV
+g8ens034    4958  500  200      1e-07  0.01    0    90     2048   none     new_seed4958_500GeV
+g8ens035    6176  500  200      1e-07  0.01    0    90     2048   none     new_seed6176_500GeV
+g8ens036    7887  500  200      1e-07  0.01    0    90     2048   none     new_seed7887_500GeV
+g8ens037    2652  500  200      1e-07  0.01    0    90     2048   none     new_seed2652_500GeV
+g8ens038    1543  500  200      1e-07  0.01    0    90     2048   none     new_seed1543_500GeV
+g8ens039    9085  500  200      1e-07  0.01    0    90     2048   none     new_seed9085_500GeV
+g8ens040    3880  500  200      1e-07  0.01    0    90     2048   none     new_seed3880_500GeV
+g8ens041    7949  500  200      1e-07  0.01    0    90     2048   none     new_seed7949_500GeV
+g8ens042    3661  500  200      1e-07  0.01    0    90     2048   none     new_seed3661_500GeV
+g8ens043    4371  500  200      1e-07  0.01    0    90     2048   none     new_seed4371_500GeV
+g8ens044    7432  500  200      1e-07  0.01    0    90     2048   none     new_seed7432_500GeV
+g8ens045    5871  500  200      1e-07  0.01    0    90     2048   none     new_seed5871_500GeV
+g8ens046    1058  500  200      1e-07  0.01    0    90     2048   none     new_seed1058_500GeV
+g8ens047    4461  500  200      1e-07  0.01    0    90     2048   none     new_seed4461_500GeV
+g8ens048    3958  500  200      1e-07  0.01    0    90     2048   none     new_seed3958_500GeV
+g8ens049    1613  500  200      1e-07  0.01    0    90     2048   none     new_seed1613_500GeV
+g8ens050    7599  500  200      1e-07  0.01    0    90     2048   none     new_seed7599_500GeV
+g8ens051    4541  500  200      1e-07  0.01    0    90     2048   none     new_seed4541_500GeV

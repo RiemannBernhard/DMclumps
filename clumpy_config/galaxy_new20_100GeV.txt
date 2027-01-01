@@ -1,0 +1,25 @@
+# 20 new spherical Milky Way galaxies, full sky (360 deg), m_DM = 100 GeV.
+# Seeds: rows g8ens032-g8ens051 of galaxy_ensemble_100.txt, never run before.
+# Same settings as g8ens001-031, so these can be pooled with them.
+# Run with slurm/clumpy_g7_new20.sbatch
+# ID        SEED  MDM  NCLUMPS  MMIN   MMAXFR  PSI  THETA  NSIDE  GALLIST  LABEL
+g8ens032    7660  100  200      1e-07  0.01    0    90     2048   none     new_seed7660_100GeV
+g8ens033    6102  100  200      1e-07  0.01    0    90     2048   none     new_seed6102_100GeV
+g8ens034    4958  100  200      1e-07  0.01    0    90     2048   none     new_seed4958_100GeV
+g8ens035    6176  100  200      1e-07  0.01    0    90     2048   none     new_seed6176_100GeV
+g8ens036    7887  100  200      1e-07  0.01    0    90     2048   none     new_seed7887_100GeV
+g8ens037    2652  100  200      1e-07  0.01    0    90     2048   none     new_seed2652_100GeV
+g8ens038    1543  100  200      1e-07  0.01    0    90     2048   none     new_seed1543_100GeV
+g8ens039    9085  100  200      1e-07  0.01    0    90     2048   none     new_seed9085_100GeV
+g8ens040    3880  100  200      1e-07  0.01    0    90     2048   none     new_seed3880_100GeV
+g8ens041    7949  100  200      1e-07  0.01    0    90     2048   none     new_seed7949_100GeV
+g8ens042    3661  100  200      1e-07  0.01    0    90     2048   none     new_seed3661_100GeV
+g8ens043    4371  100  200      1e-07  0.01    0    90     2048   none     new_seed4371_100GeV
+g8ens044    7432  100  200      1e-07  0.01    0    90     2048   none     new_seed7432_100GeV
+g8ens045    5871  100  200      1e-07  0.01    0    90     2048   none     new_seed5871_100GeV
+g8ens046    1058  100  200      1e-07  0.01    0    90     2048   none     new_seed1058_100GeV
+g8ens047    4461  100  200      1e-07  0.01    0    90     2048   none     new_seed4461_100GeV
+g8ens048    3958  100  200      1e-07  0.01    0    90     2048   none     new_seed3958_100GeV
+g8ens049    1613  100  200      1e-07  0.01    0    90     2048   none     new_seed1613_100GeV
+g8ens050    7599  100  200      1e-07  0.01    0    90     2048   none     new_seed7599_100GeV
+g8ens051    4541  100  200      1e-07  0.01    0    90     2048   none     new_seed4541_100GeV
