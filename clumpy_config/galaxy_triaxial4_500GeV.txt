@@ -1,0 +1,10 @@
+# 4 non-spherical (triaxial) Milky Way galaxies, full sky, m_DM = 500 GeV.
+# A different population: do NOT pool with the spherical galaxies.
+# Halo shape: clumpy_params_g7_triaxial.txt (needed: PARAMS=clumpy_config/clumpy_params_g7_triaxial.txt)
+# Same clumps as the 100 GeV file: flux maps only, NO extra statistics.
+# Run with slurm/clumpy_g7_new20.sbatch
+# ID        SEED  MDM  NCLUMPS  MMIN   MMAXFR  PSI  THETA  NSIDE  GALLIST  LABEL
+tri001      1901  500  200      1e-07  0.01    0    90     2048   none     triaxial_seed1901_500GeV
+tri002      3687  500  200      1e-07  0.01    0    90     2048   none     triaxial_seed3687_500GeV
+tri003      4351  500  200      1e-07  0.01    0    90     2048   none     triaxial_seed4351_500GeV
+tri004      2294  500  200      1e-07  0.01    0    90     2048   none     triaxial_seed2294_500GeV

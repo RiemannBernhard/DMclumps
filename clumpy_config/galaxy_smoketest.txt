@@ -1,0 +1,3 @@
+# Short test (a few minutes): small map, only clumps above 1e7 Msol. Not for science.
+# ID        SEED  MDM  NCLUMPS  MMIN   MMAXFR  PSI  THETA  NSIDE  GALLIST  LABEL
+smoketest   99991 100  200      1e7    0.01    0    90     64     none     smoketest
